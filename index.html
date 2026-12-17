@@ -1,0 +1,238 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sabarinathan L | QA Engineer Portfolio</title>
+<meta name="description" content="Sabarinathan L - QA Engineer Portfolio. Manual Testing, UI Automation, API Testing and Mobile Testing.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg:#080d1b; --panel:#111a2e; --text:#f4f6ff;
+  --muted:#9ba8c2; --accent:#8b7cff; --cyan:#54d6d0;
+  --line:rgba(255,255,255,.1);
+}
+*{box-sizing:border-box;margin:0;padding:0;scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;line-height:1.7}
+a{color:inherit;text-decoration:none}
+.container{width:min(1120px,90%);margin:auto}
+nav{position:sticky;top:0;z-index:10;background:rgba(8,13,27,.88);backdrop-filter:blur(15px);border-bottom:1px solid var(--line)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-family:'Space Grotesk';font-size:22px;font-weight:700}
+.logo span{color:var(--accent)}
+.navlinks{display:flex;gap:25px;color:var(--muted);font-size:14px}
+.navlinks a:hover{color:white}
+.hero{padding:110px 0 100px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;width:420px;height:420px;background:#6656ff;filter:blur(180px);opacity:.18;right:-80px;top:0}
+.tag{display:inline-block;border:1px solid rgba(139,124,255,.4);color:#b7adff;background:rgba(139,124,255,.1);padding:7px 14px;border-radius:30px;font-size:13px}
+h1{font:700 clamp(43px,7vw,76px)/1.1 'Space Grotesk';margin:25px 0 18px;letter-spacing:-3px}
+h1 span{background:linear-gradient(90deg,#a89aff,#54d6d0);background-clip:text;color:transparent}
+.hero p{max-width:670px;color:var(--muted);font-size:17px}
+.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.btn{padding:12px 21px;border-radius:9px;font-weight:700;font-size:14px;display:inline-block;transition:.2s}
+.primary{background:linear-gradient(100deg,#8170ff,#5d9eff);color:white}
+.secondary{border:1px solid var(--line);color:white}
+.btn:hover{transform:translateY(-3px)}
+.metrics{display:flex;gap:45px;margin-top:55px;flex-wrap:wrap}
+.metric strong{display:block;font:700 27px 'Space Grotesk'}
+.metric small{color:var(--muted)}
+section{padding:78px 0}
+.section-label{color:var(--cyan);font-size:12px;letter-spacing:2px;text-transform:uppercase;font-weight:700}
+h2{font:700 clamp(30px,4vw,42px) 'Space Grotesk';margin:9px 0 28px}
+.intro{color:var(--muted);max-width:760px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:19px}
+.card{background:linear-gradient(145deg,rgba(20,31,54,.95),rgba(13,21,38,.95));border:1px solid var(--line);border-radius:16px;padding:25px;transition:.25s}
+.card:hover{transform:translateY(-5px);border-color:rgba(139,124,255,.55)}
+.card h3{font:600 20px 'Space Grotesk';margin-bottom:9px}
+.card p{color:var(--muted);font-size:14px}
+.pills{display:flex;gap:8px;flex-wrap:wrap;margin-top:17px}
+.pill{font-size:12px;padding:5px 10px;background:rgba(139,124,255,.12);color:#c4bcff;border-radius:20px}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.skill{padding:20px;background:var(--panel);border:1px solid var(--line);border-radius:13px}
+.skill h3{font-size:16px;margin-bottom:10px}
+.skill p{color:var(--muted);font-size:14px}
+.timeline{border-left:1px solid #6556c9;padding:5px 0 5px 25px;margin-left:8px}
+.timeline h3{font:600 21px 'Space Grotesk'}
+.timeline p{color:var(--muted);margin-top:6px}
+.contact{background:linear-gradient(130deg,rgba(109,91,255,.15),rgba(84,214,208,.07));border:1px solid var(--line);padding:35px;border-radius:18px}
+.contact a{color:#b9adff}
+footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-size:13px;text-align:center}
+@media(max-width:760px){
+ .navlinks{display:none}.hero{padding:80px 0}
+ .grid,.skills{grid-template-columns:1fr}
+ .metrics{gap:25px}section{padding:55px 0}
+ h1{letter-spacing:-2px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+ <div class="container nav">
+  <a class="logo" href="#home">S<span>.</span>L</a>
+  <div class="navlinks">
+   <a href="#about">About</a><a href="#skills">Skills</a>
+   <a href="#projects">Projects</a><a href="#experience">Experience</a>
+   <a href="#contact">Contact</a>
+  </div>
+ </div>
+</nav>
+
+<header class="hero" id="home">
+ <div class="container">
+  <span class="tag">QA ENGINEER · 1–2 YEARS EXPERIENCE</span>
+  <h1>Hi, I'm <span>Sabarinathan L</span></h1>
+  <p>Quality-focused QA Engineer passionate about building reliable software through Manual Testing, UI Automation, API Testing and Mobile Application Testing.</p>
+  <div class="actions">
+   <a class="btn primary" href="#projects">Explore My Projects ↗</a>
+   <a class="btn secondary" href="mailto:sabarisabari8682@gmail.com">Contact Me</a>
+  </div>
+  <div class="metrics">
+   <div class="metric"><strong>1–2 Years</strong><small>Professional Experience</small></div>
+   <div class="metric"><strong>08</strong><small>Project Portfolio</small></div>
+   <div class="metric"><strong>04</strong><small>Testing Areas</small></div>
+  </div>
+ </div>
+</header>
+
+<section id="about">
+ <div class="container">
+  <div class="section-label">01 / About Me</div>
+  <h2>Quality is my priority.</h2>
+  <p class="intro">I am a QA Engineer at App Innovation Technologies with 1–2 years of experience in software quality assurance. I work across web and mobile applications, focusing on validating functionality, identifying defects, testing APIs and supporting automation efforts. I enjoy understanding application behaviour, exploring edge cases and helping teams deliver dependable software.</p>
+ </div>
+</section>
+
+<section id="skills">
+ <div class="container">
+  <div class="section-label">02 / Technical Expertise</div>
+  <h2>Skills & Technologies</h2>
+  <div class="skills">
+   <div class="skill"><h3>Manual Testing</h3><p>Functional testing, regression testing, smoke testing, exploratory testing and defect reporting.</p></div>
+   <div class="skill"><h3>UI Automation</h3><p>Playwright, WebdriverIO, Mocha, Chai and Jest.</p></div>
+   <div class="skill"><h3>API Automation</h3><p>Jest, Supertest, API validation and smoke testing.</p></div>
+   <div class="skill"><h3>Mobile Testing</h3><p>Mobile application functionality and user-flow validation.</p></div>
+   <div class="skill"><h3>Programming</h3><p>JavaScript, TypeScript and Node.js.</p></div>
+   <div class="skill"><h3>Tools & Platforms</h3><p>Git, Git Bash, Swagger and project testing tools.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="projects">
+ <div class="container">
+  <div class="section-label">03 / My Work</div>
+  <h2>Project Portfolio</h2>
+  <p class="intro" style="margin-bottom:25px">A selection of projects across different application domains and testing activities.</p>
+  <div class="grid">
+   <article class="card">
+    <h3>01. ID-Pal</h3>
+    <p>Web application testing with UI automation and API testing activities.</p>
+    <div class="pills"><span class="pill">WebdriverIO</span><span class="pill">Mocha</span><span class="pill">Chai</span><span class="pill">JavaScript</span></div>
+   </article>
+   <article class="card">
+    <h3>02. Teemie</h3>
+    <p>QA project experience involving software application testing.</p>
+    <div class="pills"><span class="pill">QA Testing</span><span class="pill">Validation</span></div>
+   </article>
+   <article class="card">
+    <h3>03. Furthr</h3>
+    <p>Software project experience focused on application quality assurance.</p>
+    <div class="pills"><span class="pill">QA Testing</span><span class="pill">Quality Assurance</span></div>
+   </article>
+   <article class="card">
+    <h3>04. How You Doing</h3>
+    <p>Application testing experience as part of software quality activities.</p>
+    <div class="pills"><span class="pill">QA Testing</span><span class="pill">Testing</span></div>
+   </article>
+   <article class="card">
+    <h3>05. SwimSmooth</h3>
+    <p>Digital application project experience and quality validation.</p>
+    <div class="pills"><span class="pill">QA Testing</span><span class="pill">Application Testing</span></div>
+   </article>
+   <article class="card">
+    <h3>06. Lingwell</h3>
+    <p>Software application project experience in quality assurance.</p>
+    <div class="pills"><span class="pill">QA Testing</span><span class="pill">Validation</span></div>
+   </article>
+   <article class="card">
+    <h3>07. Reality Works Educator</h3>
+    <p>Educational application project experience and software testing.</p>
+    <div class="pills"><span class="pill">QA Testing</span><span class="pill">Education</span></div>
+   </article>
+   <article class="card">
+    <h3>08. Reality Works CreXo</h3>
+    <p>Frontend and backend project with UI and API automation testing configuration.</p>
+    <div class="pills"><span class="pill">Playwright</span><span class="pill">Jest</span><span class="pill">React Testing Library</span><span class="pill">Supertest</span><span class="pill">TypeScript</span></div>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section id="automation">
+ <div class="container">
+  <div class="section-label">04 / Automation</div>
+  <h2>Automation Testing</h2>
+  <div class="grid">
+   <div class="card">
+    <h3>UI Automation – ID-Pal</h3>
+    <p>Browser automation stack identified from project testing context.</p>
+    <div class="pills"><span class="pill">WebdriverIO</span><span class="pill">Mocha</span><span class="pill">Chai</span><span class="pill">JavaScript</span></div>
+   </div>
+   <div class="card">
+    <h3>UI Automation – Reality Works CreXo</h3>
+    <p>Frontend test dependencies identified in the project configuration.</p>
+    <div class="pills"><span class="pill">Playwright</span><span class="pill">Jest</span><span class="pill">React Testing Library</span><span class="pill">TypeScript</span></div>
+   </div>
+   <div class="card">
+    <h3>API Automation – Reality Works CreXo</h3>
+    <p>Backend API test scripts and testing dependencies identified in project configuration.</p>
+    <div class="pills"><span class="pill">Jest</span><span class="pill">Supertest</span><span class="pill">TypeScript</span></div>
+   </div>
+   <div class="card">
+    <h3>Backend Technologies</h3>
+    <p>Backend technologies identified in the Reality Works CreXo project.</p>
+    <div class="pills"><span class="pill">NestJS</span><span class="pill">PostgreSQL</span><span class="pill">Redis</span><span class="pill">TypeORM</span><span class="pill">Swagger</span></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="experience">
+ <div class="container">
+  <div class="section-label">05 / Career</div>
+  <h2>Experience & Education</h2>
+  <div class="timeline">
+   <h3>QA Engineer</h3>
+   <p>App Innovation Technologies</p>
+   <p>1–2 Years Experience</p>
+   <br>
+   <h3>B.E. – Computer Science and Engineering</h3>
+   <p>KSR College of Engineering</p>
+   <p>Graduated in 2024</p>
+  </div>
+ </div>
+</section>
+
+<section id="contact">
+ <div class="container">
+  <div class="section-label">06 / Get In Touch</div>
+  <div class="contact">
+   <h2>Let's connect and build quality software.</h2>
+   <p class="intro">Have an opportunity or want to connect? Feel free to reach out.</p>
+   <div class="actions">
+    <a class="btn primary" href="mailto:sabarisabari8682@gmail.com">Send an Email ↗</a>
+    <a class="btn secondary" href="https://www.linkedin.com/in/sabarinathan-l-196686300" target="_blank" rel="noopener noreferrer">LinkedIn Profile ↗</a>
+   </div>
+   <p style="margin-top:20px;color:var(--muted)">sabarisabari8682@gmail.com</p>
+  </div>
+ </div>
+</section>
+
+<footer>
+ <div class="container">© 2026 Sabarinathan L · QA Engineer Portfolio</div>
+</footer>
+
+</body>
+</html>
